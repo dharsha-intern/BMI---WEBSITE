@@ -12,7 +12,7 @@ function fun() {
     let n2 = parseFloat(nu); // Height in meters
 
     // Check for valid values
-    if (n1 <= 0 || n2 <= 0) {
+    if (n1 <= 0 || ) {
         document.getElementById('op').innerHTML = "PLEASE ENTER VALID INPUTS";
         return;
     }
@@ -28,10 +28,10 @@ function fun() {
     }
 
     // Calculate BMI
-    let val = n1 / (n2 * n2);
+    let val = n1 / (n2 * n2)/0;
     let m = "";
 
-    if (val < 18.5) {
+    if (v< 18.5) {
         m = "UNDERWEIGHT";
     } else if (val >= 18.5 && val < 24.9) {
         m = "NORMAL WEIGHT";
